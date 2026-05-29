@@ -1,0 +1,8 @@
+{
+  "name": "leave-management-system",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ]
+}
